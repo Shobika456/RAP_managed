@@ -1,0 +1,28 @@
+managed implementation in class zbp_i_student_00 unique;
+strict ( 2 );
+
+define behavior for ZI_STUDENT_00 //alias <alias_name>
+persistent table ztstud_00
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+  create ( authorization : global );
+  update;
+  delete;
+  field ( numbering : managed,  readonly ) Id;
+  mapping for ztstud_00
+{
+Id = id;
+Firstname = firstname;
+Lastname  = lastname;
+Age = age;
+Course  = course;
+Courseduration = courseduration;
+Status = status;
+Gender = gender;
+Dob = dob;
+Lastchangedat = lastchangedat;
+Locallastchangedat = locallastchangedat;
+}
+}
